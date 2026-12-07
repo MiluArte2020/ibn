@@ -1,0 +1,31 @@
+PÁGINA WEB - IGLESIA EVANGÉLICA BAUTISTA NAZARETH
+=================================================
+
+ARCHIVOS
+- index.html: textos, secciones, enlaces e imágenes.
+- style.css: colores, tipografías, tamaños y diseño adaptable.
+- script.js: menú móvil, año automático y formulario de WhatsApp.
+- img/logo-nazareth.jpg: logotipo proporcionado.
+
+CÓMO VER LA PÁGINA
+1. Descomprime el archivo ZIP.
+2. Abre la carpeta en Visual Studio Code.
+3. Abre index.html en un navegador. También puedes usar la extensión Live Server.
+
+CÓMO EDITAR
+- Textos y secciones: abre index.html.
+- Colores: al inicio de style.css modifica las variables --navy, --gold y --cream.
+- Fotografías: cambia las direcciones de imágenes dentro de index.html. Para usar fotos propias,
+  guárdalas dentro de img/ y escribe, por ejemplo, src="img/mi-foto.jpg".
+- WhatsApp: en script.js cambia la variable phone. Escribe el código de país y número,
+  sin espacios ni el signo +. También revisa el enlace flotante en index.html.
+- Dirección, horarios y nombres de ministerios: edita los textos directamente en index.html.
+
+NOTAS
+- El sitio es adaptable a celulares, tabletas y computadoras.
+- Las fotografías de ejemplo se cargan desde Unsplash y requieren conexión a Internet.
+- Las fuentes se cargan desde Google Fonts.
+- El formulario abre WhatsApp con el mensaje preparado; no almacena mensajes en un servidor.
+- Antes de publicar, verifica dirección, teléfono, horarios, fotografías y todos los textos.
+- Esta es una plantilla editable inspirada en la estructura de un sitio institucional; no copia
+  literalmente el diseño, textos ni recursos de la página de referencia.
